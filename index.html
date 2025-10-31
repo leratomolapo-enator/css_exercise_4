@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloomas - Beautiful Flowers</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+</head>
+<body class="min-vh-100 d-flex flex-column">
+    
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #8a2be2;">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html"> Bloomas</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="d-block w-100 text-center text-white py-5" style="background: linear-gradient(135deg, #ffb6c1, #b19cd9);">
+                    <div class="container py-5" data-aos="fade-up">
+                        <h1 class="display-4">Welcome to Bloomas</h1>
+                        <p class="lead">Where beautiful flowers bloom with love and care</p>
+                        <a href="products.html" class="btn btn-light btn-lg mt-3">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="d-block w-100 text-center text-white py-5" style="background: linear-gradient(135deg, #ff69b4, #8a2be2);">
+                    <div class="container py-5" data-aos="fade-up">
+                        <h1 class="display-4">Fresh Flowers Daily</h1>
+                        <p class="lead">Handpicked and arranged with passion</p>
+                        <a href="products.html" class="btn btn-light btn-lg mt-3">View Collection</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="d-block w-100 text-center text-white py-5" style="background: linear-gradient(135deg, #b19cd9, #ff69b4);">
+                    <div class="container py-5" data-aos="fade-up">
+                        <h1 class="display-4">Special Occasions</h1>
+                        <p class="lead">Perfect arrangements for every moment</p>
+                        <a href="products.html" class="btn btn-light btn-lg mt-3">Find Bouquets</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    
+    <div class="container my-5">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 style="color: #8a2be2;">Featured Bouquets</h2>
+            <p class="lead">Our most popular floral arrangements</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="flowers/flowz.jpg" class="card-img-top" alt="Rose Bouquet" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="color: #8a2be2;">Elegant Roses</h5>
+                        <p class="card-text">A beautiful arrangement of red and pink roses, perfect for romantic occasions.</p>
+                        <p class="h5" style="color: #ff69b4;">$49.99</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="flowers/medley.jpg" class="card-img-top" alt="Mixed Flowers" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="color: #8a2be2;">Spring Medley</h5>
+                        <p class="card-text">A vibrant mix of seasonal flowers to brighten any room or occasion.</p>
+                        <p class="h5" style="color: #ff69b4;">$39.99</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="flowers/tulips.jpg" class="card-img-top" alt="Tulip Bouquet" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="color: #8a2be2;">Tulip Fantasy</h5>
+                        <p class="card-text">Colorful tulips arranged to bring spring freshness to your home.</p>
+                        <p class="h5" style="color: #ff69b4;">$44.99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4" data-aos="fade-up">
+            <a href="products.html" class="btn btn-lg text-white" style="background-color: #8a2be2; border-color: #8a2be2;">View All Products</a>
+        </div>
+    </div>
+
+    
+    <div class="container my-5">
+        <div class="alert alert-info" role="alert" data-aos="fade-up">
+            <h4 class="alert-heading">Special Offer!</h4>
+            <p>Get 15% off your first order when you sign up for our newsletter. Fresh flower updates and exclusive deals delivered to your inbox.</p>
+            <hr>
+            <div class="input-group">
+                <input type="email" class="form-control" placeholder="Your email address">
+                <button class="btn text-white" type="button" style="background-color: #8a2be2; border-color: #8a2be2;">Subscribe</button>
+            </div>
+        </div>
+    </div>
+
+    
+    <footer class="bg-dark text-white mt-auto py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Bloomas Flower Shop</h5>
+                    <p>Bringing beauty and joy through fresh flowers since 2010.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="products.html" class="text-light text-decoration-none">Products</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li>123 Flower Street, Blossom City</li>
+                        <li>Phone: (555) 123-4567</li>
+                        <li>Email: info@bloomas.com</li>
+                    </ul>
+                </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
+
+
